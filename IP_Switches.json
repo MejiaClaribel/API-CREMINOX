@@ -1,0 +1,200 @@
+[
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.80",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Pañol",
+        "MAC": "78:8A:20:E2:AB:A0",
+        "Estado": "Inactivo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.208",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Electronica/Sistemas",
+        "MAC": "FC:EC:DA:3D:8D:C3",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.207",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Administracion",
+        "MAC": "70:A7:41:64:30:75",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.206",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Administracion",
+        "MAC": "70:A7:41:64:2F:41",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.205",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Produccion/RRHH",
+        "MAC": "FC:EC:DA:3D:8D:D7",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.204",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Electronica/Ensamblado",
+        "MAC": "74:83:C2:33:14:A3",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.203",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Ingenieria/Ventas",
+        "MAC": "74:AC:B9:23:37:6B",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "AP UNIFI (WiFi)",
+        "IP": "192.168.20.202",
+        "Modelo": "",
+        "Marca": "Ubiquiti Networks inc.",
+        "Departamento": "Administracion",
+        "MAC": "70:A7:41:64:30:79",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "CAMARA IP",
+        "IP": "192.168.20.174",
+        "Modelo": "DS-2CD1343G0-I",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "Beron de Astrada",
+        "MAC": "80:7C:62:6C:F0:4D",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "CAMARA IP",
+        "IP": "192.168.20.173",
+        "Modelo": "DS-2CD1343G0-I",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "Beron de Astrada",
+        "MAC": "80:7C:62:6C:F0:39",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "CAMARA IP",
+        "IP": "192.168.20.172",
+        "Modelo": "DS-2CD1123GOE-l",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "SISTEMAS",
+        "MAC": "98:F1:12:9F:50:52",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "CAMARA IP",
+        "IP": "192.168.20.171",
+        "Modelo": "DS-2CD1123GOE-l",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "SISTEMAS",
+        "MAC": "98:F1:12:9F:50:55",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "CAMARA IP",
+        "IP": "192.168.20.170",
+        "Modelo": "DS-2CD1123GOE-l",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "SISTEMAS",
+        "MAC": "98:F1:12:9F:50:26",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "CENTRAL TEL",
+        "IP": "192.168.20.191",
+        "Modelo": "SL2100",
+        "Marca": "NEC",
+        "Departamento": "RACK-03",
+        "MAC": "00:60:B9:94:19:C3",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "CENTRAL TEL",
+        "IP": "192.168.20.190",
+        "Modelo": "SL2100",
+        "Marca": "NEC",
+        "Departamento": "RACK-03",
+        "MAC": "00:60:B9:94:19:C3",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "DVR",
+        "IP": "192.168.20.182",
+        "Modelo": "DH-XVR1B04-I",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "RACK-01",
+        "MAC": "B4:4C:3B:06:DB:8F",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "DVR",
+        "IP": "192.168.20.181",
+        "Modelo": "DS-7216HGI-K1",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "Administracion",
+        "MAC": "24:0F:9B:27:FB:3A",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "DVR",
+        "IP": "192.168.20.135",
+        "Modelo": "DS-7216HQHI-F2/N",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "RACK-01",
+        "MAC": "A4:14:37:B6:4C:0D",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "DVR",
+        "IP": "192.168.20.131",
+        "Modelo": "DS-7216HGHI-SHSE",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "RACK-01",
+        "MAC": "C4:2F:90:9B:A5:8C",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "DVR",
+        "IP": "192.168.20.130",
+        "Modelo": "DS-7216HGHI-SHSE",
+        "Marca": "Hangzhou Hikivision",
+        "Departamento": "RACK-01",
+        "MAC": "C4:2F:90:8F:3C:2C",
+        "Estado": "Activo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "IMPRESORA",
+        "IP": "192.168.20.227",
+        "Modelo": "Aficio MP 301",
+        "Marca": "Ricoh",
+        "Departamento": "Administracion",
+        "MAC": "00:26:73:CD:66:EC",
+        "Estado": "Inactivo"
+    },
+    {
+        "TIPO_DISPOSITIVO": "IMPRESORA",
+        "IP": "192.168.20.229",
+        "Modelo": "LaserJet MFP M236sdw",
+        "Marca": "HP",
+        "Departamento": "GERENCIA",
+        "MAC": "30:24:A9:F3:E7:18",
+        "Estado": "Activo"
+    }
+]
