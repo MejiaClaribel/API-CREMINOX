@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@react-email/components": "0.5.7"
+  }
+}
