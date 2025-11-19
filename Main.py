@@ -3,10 +3,13 @@ from fastapi.middleware.cors import CORSMiddleware
 import json
 import asyncio
 from ping3 import ping
+import pandas as pd
+from envio_correos import loop_envio_correos
+from envio_correos import enviar_correo
+
 
 app = FastAPI()
 
-# Permitir CORS para cualquier origen
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -15,11 +18,21 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Cargar datos desde JSON
-with open("IP_Switches.json", "r") as f:
+# Convierte Excel a JSON
+def convertir_excel_a_json(archivo_excel: str, archivo_json: str):
+    df = pd.read_excel(archivo_excel, sheet_name=0, header=2)
+    df.columns = ["TIPO_DISPOSITIVO", "IP", "Modelo", "Marca", "Departamento", "MAC", "Estado"]
+    df = df.fillna("")
+    registros = df.to_dict(orient="records")
+    with open(archivo_json, "w", encoding="utf-8") as f:
+        json.dump(registros, f, indent=4, ensure_ascii=False)
+
+convertir_excel_a_json("IP_Switches.xlsx", "IP_Switches.json")
+
+# Cargar JSON
+with open("IP_Switches.json", "r", encoding="utf-8") as f:
     switches = json.load(f)
 
-# Crear diccionario central con estado de cada switch
 estado_switches = {}
 for s in switches:
     estado_switches[s["IP"]] = {
@@ -31,40 +44,50 @@ for s in switches:
         "modelo": s["Modelo"]
     }
 
-# Función asincrónica para actualizar estado vía ping cada X segundos
+def actualizar_json():
+    for i, switch in enumerate(switches):
+        ip = switch["IP"]
+        if ip in estado_switches:
+            switch["Estado"] = "Activo" if estado_switches[ip]["estado"] == "online" else "Inactivo"
+    with open("IP_Switches.json", "w") as f:
+        json.dump(switches, f, indent=4)
+
+# Loop de ping
 async def actualizar_estado_loop():
     while True:
         for ip in estado_switches:
             try:
                 respuesta = ping(ip, timeout=1)
                 estado_switches[ip]["estado"] = "online" if respuesta else "offline"
-            except Exception:
+            except:
                 estado_switches[ip]["estado"] = "offline"
-        await asyncio.sleep(5)  # cada 5 segundos
+        actualizar_json()
+        await asyncio.sleep(5)
 
-# Iniciar loop de actualización al arrancar el servidor
 @app.on_event("startup")
 async def startup_event():
     asyncio.create_task(actualizar_estado_loop())
+    asyncio.create_task(loop_envio_correos(estado_switches))
 
-# Endpoint WebSocket para empujar estados en tiempo real
 @app.websocket("/ws")
 async def websocket_endpoint(websocket: WebSocket):
     await websocket.accept()
-    print("Cliente conectado por WebSocket")
     try:
         while True:
             await websocket.send_json(estado_switches)
-            await asyncio.sleep(5)  # enviar cada 5 segundos
-    except Exception as e:
-        print("Cliente desconectado", e)
+            await asyncio.sleep(5)
+    except:
+        pass
 
-# Endpoint de prueba
 @app.get("/")
 def read_root():
-    return {"mensaje": "Hola, ya estaaaaaaa"}
+    return {"mensaje": "Servidor activo"}
 
-# Endpoint para obtener todos los switches con estado actualizado
 @app.get("/switches")
 def get_switches():
     return estado_switches
+
+@app.post("/enviar-correo")
+async def enviar_correo_endpoint():
+    await enviar_correo(estado_switches)
+    return {"mensaje": "Correo enviado correctamente"}
